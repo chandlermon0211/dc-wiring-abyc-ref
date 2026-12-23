@@ -1,0 +1,22 @@
+{
+  "name": "dc-wiring-abyc-ref",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript helpers for 12V/24V/48V DC wire gauge and fuse sizing (ABYC E-11), cold-weather solar Voc checks, RV appliance runtime, trolling motor battery sizing, and charger compatibility.",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types test/verify-tool-math.mjs"
+  },
+  "keywords": [
+    "dc-wiring",
+    "abyc-e11",
+    "wire-gauge",
+    "lifepo4",
+    "solar-mppt",
+    "cold-voc",
+    "rv-electrical",
+    "marine-electrical",
+    "trolling-motor"
+  ],
+  "homepage": "https://dcwiringguide.com/tools/",
+  "license": "MIT"
+}
